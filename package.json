@@ -1,0 +1,22 @@
+{
+  "name": "@rnwebtorrent/monorepo",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "app": "yarn workspace @rnwebtorrent/app"
+  },
+  "workspaces": [
+    "packages/app",
+    "packages/react-native-nitro-utp",
+    "packages/webtorrent",
+    "packages/path",
+    "packages/crypto",
+    "packages/url",
+    "packages/os",
+    "packages/webrtc-polyfill",
+    "packages/uint8-util",
+    "packages/parse-torrent"
+  ],
+  "packageManager": "yarn@4.12.0"
+}

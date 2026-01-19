@@ -1,0 +1,23 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": [
+    "nitroutp"
+  ],
+  "ios": {
+    "iosModuleName": "NitroUtp"
+  },
+  "android": {
+    "androidNamespace": [
+      "nitroutp"
+    ],
+    "androidCxxLibName": "NitroUtp"
+  },
+  "autolinking": {
+    "NitroUtp": {
+      "cpp": "HybridNitroUtp"
+    }
+  },
+  "ignorePaths": [
+    "**/node_modules"
+  ]
+}
